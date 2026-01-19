@@ -1,0 +1,19 @@
+{
+  "name": "mp3-to-segments",
+  "version": "1.0.0",
+  "description": "Split MP3 files into segments with speech-to-text transcription",
+  "type": "module",
+  "bin": {
+    "mp3-to-segments": "./index.mjs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.2",
+    "fluent-ffmpeg": "^2.1.3",
+    "whisper-node": "^1.1.1"
+  }
+}
